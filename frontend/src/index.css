@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Circular Font , Modern Sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Circular+Std:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Circular Std', sans-serif;
+  background-color: #f8fafc; /* lighter grey background */
+}
+
+/* Toast Notification Animations */
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  10% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  90% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slideDown {
+  animation: slideDown 5s ease-in-out forwards;
+}
+
+.animate-slideIn {
+  animation: slideIn 0.3s ease-out forwards;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Smooth transition for toast exit */
+.toast-exit {
+  animation: slideIn 0.3s ease-out reverse forwards;
+}
+
+/* University of Nottingham Color Palette */
+:root {
+  --uon-blue: #003366;  
+  --uon-navy: #002147;      
+  --uon-light-blue: #6699cc; 
+  --uon-green: #006633;    
+  --uon-light-green: #66cc99; 
+  --uon-red: #cc3333;      
+  --uon-orange: #ff9900;    
+  --uon-yellow: #ffcc00;    
+}
+
+/* Tailwind Custom Colors */
+@layer base {
+  .bg-uon-blue {
+    background-color: #003366;
+  }
+  .bg-uon-navy {
+    background-color: #002147;
+  }
+  .bg-uon-light-blue {
+    background-color: #6699cc;
+  }
+  .bg-uon-green {
+    background-color: #006633;
+  }
+  .bg-uon-light-green {
+    background-color: #66cc99;
+  }
+  .bg-uon-red {
+    background-color: #cc3333;
+  }
+  .bg-uon-orange {
+    background-color: #ff9900;
+  }
+  .bg-uon-yellow {
+    background-color: #ffcc00;
+  }
+  
+  .text-uon-blue {
+    color: #003366;
+  }
+  .text-uon-navy {
+    color: #002147;
+  }
+  .text-uon-light-blue {
+    color: #6699cc;
+  }
+  .text-uon-green {
+    color: #006633;
+  }
+  .text-uon-light-green {
+    color: #66cc99;
+  }
+  .text-uon-red {
+    color: #cc3333;
+  }
+  .text-uon-orange {
+    color: #ff9900;
+  }
+  .text-uon-yellow {
+    color: #ffcc00;
+  }
+  
+  .border-uon-blue {
+    border-color: #003366;
+  }
+  .border-uon-green {
+    border-color: #006633;
+  }
+}
+
+.btn-uon-primary {
+  @apply bg-uon-blue text-white font-semibold py-2 px-4 rounded-lg shadow-md hover:bg-uon-navy transition duration-150;
+}
+
+.btn-uon-secondary {
+  @apply bg-uon-green text-white font-semibold py-2 px-4 rounded-lg shadow-md hover:bg-uon-light-green transition duration-150;
+}
+
+.btn-uon-outline {
+  @apply bg-transparent border border-uon-blue text-uon-blue font-semibold py-2 px-4 rounded-lg hover:bg-uon-blue hover:text-white transition duration-150;
+}
